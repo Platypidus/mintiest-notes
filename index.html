@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Minty Notes</title>
-<meta name="description" content="Notes, checklists, reminders and passwords, for Android, Windows and Linux.">
+<title>Mintiest Notes</title>
+<meta name="description" content="Notes, checklists, reminders and passwords, for Android, Windows, Mac and Linux.">
 <link rel="icon" href="minty.png">
 <style>
   :root { color-scheme: light dark; --back: #f1faf6; --ink: #14201b; --soft: #45564e; --card: #e4f2eb; --mint: #087a5e; --on: #fff; }
@@ -33,24 +33,29 @@
 <main>
   <header>
     <img src="minty.png" alt="">
-    <h1>Minty Notes</h1>
+    <h1>Mintiest Notes</h1>
     <p>Notes, checklists, reminders and passwords. Free, no ads, no account needed. In English, Suomi, Svenska and Norsk.</p>
     <p><small>Early version. Keep a backup of anything important.</small></p>
   </header>
   <div id="apps">
     <section class="app" data-for="android">
       <h2>Android phone</h2>
-      <a class="get" href="https://github.com/Platypidus/minty-notes/releases/latest/download/Minty-Notes.apk">Download for Android</a>
+      <a class="get" href="https://github.com/Platypidus/minty-notes/releases/latest/download/Mintiest-Notes.apk">Download for Android</a>
       <small>Open the downloaded file. If the phone asks, allow your browser to install apps. Needs Android 12 or newer.</small>
     </section>
     <section class="app" data-for="windows">
       <h2>Windows</h2>
-      <a class="get" href="https://github.com/Platypidus/minty-notes/releases/latest/download/Minty-Notes.msi">Download for Windows</a>
+      <a class="get" href="https://github.com/Platypidus/minty-notes/releases/latest/download/Mintiest-Notes.msi">Download for Windows</a>
       <small>Open the downloaded file. Windows may warn that it doesn't know the maker: choose More info, then Run anyway.</small>
+    </section>
+    <section class="app" data-for="mac">
+      <h2>Mac</h2>
+      <a class="get" href="https://github.com/Platypidus/minty-notes/releases/latest/download/Mintiest-Notes.dmg">Download for Mac</a>
+      <small>For Macs with an Apple chip (M1 or newer). Open the file and drag Mintiest Notes onto Applications. The first time, your Mac says it doesn't know the maker: open System Settings, Privacy &amp; Security, scroll down and choose Open Anyway.</small>
     </section>
     <section class="app" data-for="linux">
       <h2>Linux</h2>
-      <a class="get" href="https://github.com/Platypidus/minty-notes/releases/latest/download/minty-notes.deb">Download for Ubuntu, Mint and Debian</a>
+      <a class="get" href="https://github.com/Platypidus/minty-notes/releases/latest/download/mintiest-notes.deb">Download for Ubuntu, Mint and Debian</a>
       <small>Open the downloaded file with your software installer.</small>
     </section>
   </div>
@@ -63,7 +68,7 @@
     <p>Sync is free and goes through your own Google Drive. There is nothing to set up at Google.</p>
     <ol>
       <li><b>On the first device</b>, open sync. Phone: the gear at the top right, then Sync. Computer: Settings, Sync.</li>
-      <li>Press <b>Choose Google account</b>, pick your account, and allow Minty Notes to keep its own data in your Drive. It can't see your other files.</li>
+      <li>Press <b>Choose Google account</b>, pick your account, and allow Mintiest Notes to keep its own data in your Drive. It can't see your other files.</li>
       <li>Make up a <b>sync password</b> and write it down. Your notes are locked with it before they leave the device, so nobody can recover it for you.</li>
       <li><b>On every other device</b>, do the same with the same account and the same sync password. Your notes appear within a minute or so.</li>
     </ol>
@@ -85,13 +90,13 @@
   </section>
   <section class="app">
     <h2>Updating</h2>
-    <p>Phone: Settings, Update. Computer: Settings, Update. The first time, Android asks you to allow Minty Notes to install apps. Version 0.5 has no Update button yet: download the new version here once, and open it. Your notes stay.</p>
+    <p>Phone: Settings, Update. Computer: Settings, Update. The first time, Android asks you to allow Mintiest Notes to install apps. Version 0.5 has no Update button yet: download the new version here once, and open it. Your notes stay.</p>
   </section>
   <p style="text-align:center"><small><a href="privacy.html" style="color:inherit">Privacy</a></small></p>
 </main>
 <script>
   // The visitor's own kind of device comes first.
-  const me = navigator.userAgent, kind = /Android/.test(me) ? "android" : /Windows/.test(me) ? "windows" : /Linux/.test(me) ? "linux" : "";
+  const me = navigator.userAgent, kind = /Android/.test(me) ? "android" : /Windows/.test(me) ? "windows" : /Macintosh/.test(me) ? "mac" : /Linux/.test(me) ? "linux" : "";
   const mine = document.querySelector(`[data-for="${kind}"]`);
   if (mine) { mine.classList.add("first"); mine.parentNode.prepend(mine); }
 </script>
