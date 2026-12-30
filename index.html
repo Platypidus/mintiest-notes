@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minty Notes</title>
+<meta name="description" content="Notes, checklists, reminders and passwords, for Android, Windows and Linux.">
+<link rel="icon" href="minty.png">
+<style>
+  :root { color-scheme: light dark; --back: #f1faf6; --ink: #14201b; --soft: #45564e; --card: #e4f2eb; --mint: #087a5e; --on: #fff; }
+  @media (prefers-color-scheme: dark) { :root { --back: #0b1411; --ink: #dce8e2; --soft: #b5c6be; --card: #15231d; --mint: #6fe3be; --on: #00382a; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--back); color: var(--ink); font: 18px/1.55 system-ui, sans-serif; }
+  main { max-width: 640px; margin: auto; padding: 40px 20px 60px; }
+  header { text-align: center; }
+  header img { width: 104px; }
+  h1 { margin: 8px 0 4px; font-size: 2.1rem; }
+  h2 { margin: 0; font-size: 1.2rem; }
+  p { margin: 8px 0; color: var(--soft); }
+  .app { background: var(--card); border-radius: 20px; padding: 22px; margin-top: 16px; }
+  .app.first { outline: 3px solid var(--mint); }
+  a.get { display: block; margin: 14px 0 10px; padding: 15px; border-radius: 28px; background: var(--mint); color: var(--on); text-align: center; text-decoration: none; font-weight: 600; }
+  a.get:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+  small { color: var(--soft); }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="minty.png" alt="">
+    <h1>Minty Notes</h1>
+    <p>Notes, checklists, reminders and passwords. Free, no ads, no account needed.</p>
+    <p><small>Early version. Keep a backup of anything important. Syncing through your own Google Drive is coming; a shared folder already works between computers.</small></p>
+  </header>
+  <div id="apps">
+    <section class="app" data-for="android">
+      <h2>Android phone</h2>
+      <a class="get" href="https://github.com/Platypidus/minty-notes/releases/latest/download/Minty-Notes.apk">Download for Android</a>
+      <small>Open the downloaded file. If the phone asks, allow your browser to install apps. Needs Android 12 or newer.</small>
+    </section>
+    <section class="app" data-for="windows">
+      <h2>Windows</h2>
+      <a class="get" href="https://github.com/Platypidus/minty-notes/releases/latest/download/Minty-Notes.msi">Download for Windows</a>
+      <small>Open the downloaded file. Windows may warn that it doesn't know the maker: choose More info, then Run anyway.</small>
+    </section>
+    <section class="app" data-for="linux">
+      <h2>Linux</h2>
+      <a class="get" href="https://github.com/Platypidus/minty-notes/releases/latest/download/minty-notes.deb">Download for Ubuntu, Mint and Debian</a>
+      <small>Open the downloaded file with your software installer.</small>
+    </section>
+  </div>
+</main>
+<script>
+  // The visitor's own kind of device comes first.
+  const me = navigator.userAgent, kind = /Android/.test(me) ? "android" : /Windows/.test(me) ? "windows" : /Linux/.test(me) ? "linux" : "";
+  const mine = document.querySelector(`[data-for="${kind}"]`);
+  if (mine) { mine.classList.add("first"); mine.parentNode.prepend(mine); }
+</script>
+</body>
+</html>
