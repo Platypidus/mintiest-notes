@@ -21,6 +21,8 @@
   .app.first { outline: 3px solid var(--mint); }
   a.get { display: block; margin: 14px 0 10px; padding: 15px; border-radius: 28px; background: var(--mint); color: var(--on); text-align: center; text-decoration: none; font-weight: 600; }
   a.get:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+  ol { padding-left: 22px; margin: 12px 0; }
+  li { margin: 8px 0; }
   small { color: var(--soft); }
 </style>
 </head>
@@ -30,7 +32,7 @@
     <img src="minty.png" alt="">
     <h1>Minty Notes</h1>
     <p>Notes, checklists, reminders and passwords. Free, no ads, no account needed.</p>
-    <p><small>Early version. Keep a backup of anything important. Syncing through your own Google Drive is coming; a shared folder already works between computers.</small></p>
+    <p><small>Early version. Keep a backup of anything important.</small></p>
   </header>
   <div id="apps">
     <section class="app" data-for="android">
@@ -49,6 +51,23 @@
       <small>Open the downloaded file with your software installer.</small>
     </section>
   </div>
+  <section class="app">
+    <h2>Use the same notes on all your devices</h2>
+    <p>Sync is free and goes through your own Google Drive. There is nothing to set up at Google.</p>
+    <ol>
+      <li><b>On the first device</b>, open sync. Phone: the menu, Settings, Sync. Computer: More.</li>
+      <li>Press <b>Choose Google account</b>, pick your account, and allow Minty Notes to keep its own data in your Drive. It can't see your other files.</li>
+      <li>Make up a <b>sync password</b> and write it down. Your notes are locked with it before they leave the device, so nobody can recover it for you.</li>
+      <li><b>On every other device</b>, do the same with the same account and the same sync password. Your notes appear within a minute or so.</li>
+    </ol>
+    <p>Keep passwords in Minty too? Turn on sync on the new device first. Then open Passwords there with the master password you already have.</p>
+    <p><b>If it doesn't work:</b> check that both devices use the same Google account, then press Sync now. No Google account? On computers, choose "Use a folder instead" with any shared folder.</p>
+  </section>
+  <section class="app">
+    <h2>Updating</h2>
+    <p>Phone: Settings, Update. Computer: More, Update. The first time, Android asks you to allow Minty Notes to install apps. Version 0.5 has no Update button yet: download the new version here once, and open it. Your notes stay.</p>
+  </section>
+  <p style="text-align:center"><small><a href="privacy.html" style="color:inherit">Privacy</a></small></p>
 </main>
 <script>
   // The visitor's own kind of device comes first.
