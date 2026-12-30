@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>A shared note in Minty Notes</title>
+<link rel="icon" href="minty.png">
+<style>
+  :root { color-scheme: light dark; --back: #f1faf6; --ink: #14201b; --soft: #45564e; --card: #e4f2eb; --mint: #087a5e; --on: #fff; }
+  @media (prefers-color-scheme: dark) { :root { --back: #0b1411; --ink: #dce8e2; --soft: #b5c6be; --card: #15231d; --mint: #6fe3be; --on: #00382a; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--back); color: var(--ink); font: 18px/1.55 system-ui, sans-serif; }
+  main { max-width: 640px; margin: auto; padding: 40px 20px 60px; }
+  header { text-align: center; }
+  header img { width: 104px; }
+  h1 { margin: 8px 0 4px; font-size: 2.1rem; }
+  h2 { margin: 0; font-size: 1.2rem; }
+  p { margin: 8px 0; color: var(--soft); }
+  .app { background: var(--card); border-radius: 20px; padding: 22px; margin-top: 16px; }
+  .app.first { outline: 3px solid var(--mint); }
+  a.get { display: block; margin: 14px 0 10px; padding: 15px; border-radius: 28px; background: var(--mint); color: var(--on); text-align: center; text-decoration: none; font-weight: 600; }
+  a.get:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+  ol { padding-left: 22px; margin: 12px 0; }
+  li { margin: 8px 0; }
+  .code { display: flex; gap: 20px; align-items: center; flex-wrap: wrap; }
+  .code svg { width: 170px; border-radius: 12px; }
+  .code div { flex: 1; min-width: 200px; }
+  small { color: var(--soft); }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="minty.png" alt="">
+    <h1>A note for you</h1>
+    <p>Somebody wants to share a note with you in Minty Notes. You both can read and change it.</p>
+  </header>
+  <section class="app first" id="open">
+    <h2>On your Android phone</h2>
+    <a class="get" id="go" href="./">Open in Minty Notes</a>
+    <p>Nothing happens? Then <a href="./">get Minty Notes</a> first, it's free. Come back to this page afterwards and press the button again.</p>
+  </section>
+  <section class="app">
+    <h2>On a computer</h2>
+    <p>In Minty Notes, open Settings, then Open a shared note, and paste the address of this page.</p>
+  </section>
+  <p><small>Keep this link to yourself: it holds the key to the note. The key stays in your browser and isn't sent to this website.</small></p>
+</main>
+<script>
+  // Only the exact form of an invitation goes on to the app.
+  const code = location.hash.slice(1);
+  if (/^[A-Za-z0-9_-]{8,200}\.[A-Za-z0-9_-]{43}$/.test(code)) document.getElementById('go').href = 'minty:join:' + code;
+  else document.getElementById('open').innerHTML = '<h2>This link isn\'t complete</h2><p>Ask for the invitation again, and open the whole link.</p>';
+</script>
+</body>
+</html>
