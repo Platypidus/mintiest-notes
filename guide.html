@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mintiest Notes: quick start</title>
+<meta name="description" content="Set up Mintiest Notes in a few minutes: widgets, reminders, sync, sharing and passwords.">
+<link rel="icon" href="minty.png">
+<style>
+  :root { color-scheme: light dark; --back: #f1faf6; --ink: #14201b; --soft: #45564e; --card: #e4f2eb; --mint: #087a5e; --on: #fff; }
+  @media (prefers-color-scheme: dark) { :root { --back: #0b1411; --ink: #dce8e2; --soft: #b5c6be; --card: #15231d; --mint: #6fe3be; --on: #00382a; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--back); color: var(--ink); font: 18px/1.55 system-ui, sans-serif; }
+  main { max-width: 760px; margin: auto; padding: 32px 20px 60px; }
+  h1 { margin: 12px 0 4px; font-size: 2rem; line-height: 1.2; }
+  h2 { margin: 44px 0 6px; font-size: 1.4rem; }
+  h3 { margin: 0 0 2px; font-size: 1.05rem; }
+  p { margin: 8px 0; color: var(--soft); }
+  a { color: var(--mint); }
+  ol, ul { padding-left: 24px; margin: 10px 0; }
+  li { margin: 7px 0; }
+  nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0; }
+  nav a { padding: 9px 16px; border-radius: 20px; background: var(--card); text-decoration: none; }
+  .phones { display: flex; flex-wrap: wrap; gap: 24px; justify-content: center; margin: 20px 0; }
+  figure { margin: 0; width: 300px; max-width: 100%; }
+  figcaption { margin-top: 8px; color: var(--soft); font-size: .92rem; text-align: center; }
+  .phone { height: 500px; padding: 34px 12px 12px; border-radius: 34px; border: 6px solid #26332e; background: linear-gradient(165deg, #17463a, #0b1f2c 60%, #10141c); display: flex; flex-direction: column; gap: 10px; }
+  .w { background: #000; color: #fff; border-radius: 20px; padding: 10px 14px; font-size: 14px; line-height: 1.4; overflow: hidden; flex: 1; }
+  .two { display: flex; gap: 10px; flex: 1; min-height: 0; }
+  .w b.t { display: flex; gap: 6px; justify-content: space-between; font-size: 14px; margin-bottom: 4px; }
+  .w i { font-style: normal; white-space: nowrap; color: #6fe3be; }
+  .w div { display: flex; gap: 8px; margin: 5px 0; }
+  .w div::before { content: ""; flex: none; width: 14px; height: 14px; margin-top: 3px; border-radius: 50%; border: 2px solid #6fe3be; }
+  .w div.done { color: #999; text-decoration: line-through; }
+  .w div.done::before { background: #6fe3be; }
+  .w div.p1::before { border-color: #ff8a80; } .w div.p2::before { border-color: #ffb74d; }
+  .w small { display: block; color: #b0b0b0; } .w .late { color: #ff8a80; }
+  .shot { width: 100%; height: auto; display: block; border-radius: 34px; border: 6px solid #26332e; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; margin-top: 14px; }
+  .grid section { background: var(--card); border-radius: 18px; padding: 16px 18px; }
+  .grid p { margin: 0; font-size: .97rem; }
+  .get { display: block; margin: 40px 0 0; padding: 15px; border-radius: 28px; background: var(--mint); color: var(--on); text-align: center; text-decoration: none; font-weight: 600; }
+  a:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+</style>
+</head>
+<body>
+<main>
+  <a href="./">Mintiest Notes</a>
+  <h1>Quick start</h1>
+  <p>Nothing here is required. You can write your first note right away and come back for the rest.</p>
+  <nav>
+    <a href="#widgets">Widgets</a><a href="#tasks">Reminders</a><a href="#sync">Sync</a><a href="#passwords">Passwords</a><a href="#share">Sharing</a><a href="#all">Everything it does</a>
+  </nav>
+
+  <h2>The first five minutes</h2>
+  <ol>
+    <li><b>Make it yours.</b> Pick your language, a black, dark or light theme, and a color.</li>
+    <li><b>Bring your notes.</b> Export them in your old app, then choose Bring in notes.</li>
+    <li><b>Let reminders ring.</b> Allow notifications when the phone asks.</li>
+    <li><b>Put widgets on the home screen,</b> as in the examples below.</li>
+    <li><b>Turn on sync</b> if you use more than one device.</li>
+  </ol>
+
+  <h2 id="widgets">A home screen that does the work</h2>
+  <p>An example with two pages. The first is for today, the one beside it is for notes you look up often.</p>
+  <div class="phones">
+    <figure>
+      <div class="phone" role="img" aria-label="Example home screen with a widget for today's tasks above a shopping checklist and a short note">
+        <div class="w" style="flex:.72"><b class="t">Today <i>3 &nbsp; +</i></b>
+          <div class="p1"><span>Return library books<small class="late">Yesterday</small></span></div>
+          <div class="p2"><span>Dentist<small>15:00 · Bring the form</small></span></div>
+          <div><span>Water the plants<small>Every 3 days</small></span></div></div>
+        <div class="two">
+          <div class="w"><b class="t">Shopping <i>1/5 +</i></b><div>Mint tea</div><div>Oranges</div><div>Rye bread</div><div>Batteries</div><div class="done">Rice</div></div>
+          <div class="w"><b class="t">Guests <i>+</i></b>Network: Example<br>Ask us for the password.<br><br>Quiet after 22, please.</div>
+        </div>
+      </div>
+      <figcaption>Main page: tasks at the top, a checklist and a note below</figcaption>
+    </figure>
+    <figure>
+      <div class="phone" role="img" aria-label="Example second page with a long note, a packing checklist and a garden note">
+        <div class="w" style="flex:.72"><b class="t">House facts <i>+</i></b>Air filter: 40 x 50 cm, change in spring<br>Hall paint: Soft Moss, matt<br>Bike tires: 28 inch, 5 bar<br>Fridge bulb: E14, 15 W<br>Spare keys: with the neighbor<br>Boiler service: every October</div>
+        <div class="two">
+          <div class="w"><b class="t">Cabin <i>2/5 +</i></b><div>Headlamp</div><div>Card game</div><div>Coffee</div><div class="done">Matches</div><div class="done">Wool socks</div></div>
+          <div class="w"><b class="t">Garden <i>+</i></b>Peas: April<br>Potatoes: May<br>Garlic: October<br><br>Mint: in a pot, or it takes over.</div>
+        </div>
+      </div>
+      <figcaption>Second page: notes to look up, all scroll in place</figcaption>
+    </figure>
+  </div>
+  <h3>Add one</h3>
+  <ol>
+    <li>In the app, press the button with four squares at the top right. Or press and hold the home screen and choose Widgets, Mintiest Notes.</li>
+    <li>Choose <b>Note</b>, <b>Checklist</b> or <b>Tasks and reminders</b>.</li>
+    <li>Pick one you have, or type a name to start a new one.</li>
+    <li>Press and hold the widget to move it or change its size. Pull it wide for tasks, narrow for lists.</li>
+  </ol>
+  <p>Tick things off right on the widget. Press <b>+</b> to add a line, or the title to open the note. To give one widget its own color or text size, press and hold it and open its settings.</p>
+  <div class="phones">
+    <figure><img class="shot" src="guide-widget.png" alt="The page where you choose what a widget shows: note, checklist, or tasks and reminders" loading="lazy" width="410" height="560"><figcaption>Choosing what a widget shows</figcaption></figure>
+  </div>
+
+  <h2 id="tasks">Tasks and reminders</h2>
+  <p>Type it the way you would say it. The app picks out the day, the time and how often:</p>
+  <ul>
+    <li><b>dentist tomorrow 5pm</b>: tomorrow at five, with a reminder</li>
+    <li><b>clean filter every 3 months jan 5</b>: comes back every three months</li>
+    <li><b>pay rent every month p1</b>: high priority</li>
+  </ul>
+  <p>A typed time turns the reminder on. Without a time there is none until you turn it on in the task. You can add details, a project and pictures, such as a receipt.</p>
+
+  <h2 id="sync">The same notes on every device</h2>
+  <ol>
+    <li>Open Settings, Sync and choose your Google account.</li>
+    <li>Make up a sync password and write it on paper. Nobody can recover it for you.</li>
+    <li>On the next device, choose the same account and type the same sync password.</li>
+  </ol>
+  <p>Everything is encrypted before it leaves the device, and stored in your own Google Drive.</p>
+
+  <h2 id="passwords">Passwords</h2>
+  <ol>
+    <li>Open Passwords and choose a master password. Write it on paper too.</li>
+    <li>Add an entry, or let the app find passwords in the notes you brought along.</li>
+    <li>Press <b>Make a password</b> for a new one: choose the length and characters, or a string of words.</li>
+    <li>Copy with one press. The clipboard clears itself after 30 seconds.</li>
+  </ol>
+  <p>Save a password backup and try opening it before you delete the passwords anywhere else.</p>
+
+  <h2 id="share">Share a list</h2>
+  <p>Open a note's menu, press Share with people and type the other person's Gmail address, then send the link. You own the note, and everyone you invite can change it. It needs sync turned on.</p>
+
+  <h2 id="all">Everything it does</h2>
+  <div class="grid">
+    <section><h3>Fast search</h3><p>Finds words in every note as you type, and jumps between them inside a note.</p></section>
+    <section><h3>Long notes</h3><p>Drag the handle at the right edge, or jump to the start or the end.</p></section>
+    <section><h3>Sums</h3><p>Type a sum such as 12+8 in a note and the app offers the answer.</p></section>
+    <section><h3>Colors and folders</h3><p>Press and hold a note to color it, pin it or put it in a folder.</p></section>
+    <section><h3>Accounts</h3><p>Keep home and work apart, each with its own notes and sync. Move a task from one to the other.</p></section>
+    <section><h3>Fill in logins</h3><p>Android can offer your saved logins in other apps. Off until you turn it on in the Passwords menu.</p></section>
+    <section><h3>Locking</h3><p>Choose when Passwords locks: never, when the screen turns off, or after some minutes. Your place is kept.</p></section>
+    <section><h3>Backups</h3><p>Save an encrypted file to Documents, Downloads or anywhere else, and open it on any device.</p></section>
+    <section><h3>Trash</h3><p>Deleted notes wait in the trash, in Settings, so you can bring them back.</p></section>
+    <section><h3>On the computer</h3><p>The same notes, tasks and passwords on Windows, Mac and Linux. Syncs in the background after you close the window.</p></section>
+  </div>
+  <a class="get" href="./">Download Mintiest Notes</a>
+</main>
+</body>
+</html>
